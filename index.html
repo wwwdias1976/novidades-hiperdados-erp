@@ -329,7 +329,7 @@ mark{background:color-mix(in srgb,#ffd84d 55%,transparent);color:inherit;border-
 .apres .pts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;max-width:1100px}
 .apres .pts div{padding:14px 18px;border-radius:16px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);font-size:clamp(14px,1.3vw,18px);opacity:0;transform:translateY(14px);transition:opacity .5s,transform .5s}
 .apres .tela.ativo .pts div{opacity:1;transform:none}
-.apres .pts strong{display:block;color:#7ff5ea;margin-bottom:2px}
+.apres .pts strong{color:#7ff5ea}.apres .pts .tit>strong:first-child{display:block;margin-bottom:2px}
 @media (max-width:760px){.apres .pts{grid-template-columns:1fr}}
 .apres .gigante{font-size:clamp(80px,min(18vw,28vh),240px);font-weight:900;letter-spacing:-.06em;line-height:.9;background:linear-gradient(90deg,#7ff5ea,#fff,#b9a6ff);-webkit-background-clip:text;background-clip:text;color:transparent}
 .apres .lista-mes{display:flex;flex-wrap:wrap;gap:10px;max-width:1100px}
@@ -817,7 +817,7 @@ function montaApres(){
   const T=[];
   T.push(`<div class="k"><svg class="i"><use href="#i-geral"/></svg>Hiperdados ERP · atualizado em ${esc(atual)}</div><h2>O seu ERP não para de evoluir.</h2><p>Em ${nMeses} meses foram</p><div class="gigante" data-ap-n="${D.length}">0</div><p style="margin-top:16px">novidades entregues. Vamos ver as principais?</p>`);
   T.push(`<div class="k">Em números</div><h2>${porTipo("Novo módulo")} novos módulos, ${porTipo("Novo")} funções novas, ${porTipo("Melhoria")} melhorias e ${porTipo("Correção")} correções.</h2><p>Em ${MODULOS.length} áreas do sistema: ${MODULOS.slice(0,-1).join(", ")} e ${MODULOS[MODULOS.length-1]}.</p>`);
-  modNovos.forEach(o=>{const p=pontos(o);T.push(`<div class="k">${ico(o.modulo)}Novo módulo · ${esc(o.modulo)} · ${nomeMes(o)}</div><h2>${esc(o.titulo)}</h2><p>${esc(o.resumo.length>260?o.resumo.slice(0,257)+"…":o.resumo)}</p>${p.length?`<div class="pts">${p.map((x,i)=>`<div style="transition-delay:${.2+i*.08}s">${x}</div>`).join("")}</div>`:""}`)});
+  modNovos.forEach(o=>{const p=pontos(o);T.push(`<div class="k">${ico(o.modulo)}Novo módulo · ${esc(o.modulo)} · ${nomeMes(o)}</div><h2>${esc(o.titulo)}</h2><p>${esc(o.resumo.length>260?o.resumo.slice(0,257)+"…":o.resumo)}</p>${p.length?`<div class="pts">${p.map((x,i)=>`<div class="${x.startsWith("<strong>")?"tit":""}" style="transition-delay:${.2+i*.08}s">${x}</div>`).join("")}</div>`:""}`)});
   T.push(`<div class="k"><svg class="i"><use href="#i-cal"/></svg>${cap(MESES[o0.mes-1])} de ${o0.ano}</div><h2>${dez.length} novidades só neste mês</h2><div class="lista-mes">${dez.map((o,i)=>`<span style="transition-delay:${.1+i*.04}s">${esc(o.titulo)}</span>`).join("")}</div>`);
   MESES_DADOS.slice(1,4).forEach(k=>{const l=D.filter(o=>chaveMes(o)===k);T.push(`<div class="k"><svg class="i"><use href="#i-cal"/></svg>${cap(MESES[k%100-1])} de ${Math.floor(k/100)}</div><h2>${l.length} novidades</h2><div class="lista-mes">${l.map((o,i)=>`<span style="transition-delay:${.1+i*.04}s">${esc(o.titulo)}</span>`).join("")}</div>`)});
   T.push(`<div class="k">E tem muito mais</div><h2>Explore tudo do seu jeito.</h2><p>Cards, linha do tempo, módulos, mapa e lista. Busque qualquer função com Ctrl K.</p><div><button class="btn-apres" id="ap-fim" style="font-size:18px;padding:16px 26px"><svg class="i"><use href="#i-grade"/></svg>Explorar as novidades</button></div>`);
