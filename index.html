@@ -319,17 +319,19 @@ mark{background:color-mix(in srgb,#ffd84d 55%,transparent);color:inherit;border-
 .apres{position:fixed;inset:0;z-index:150;display:none;color:#fff;background:#04181b;overflow:hidden}
 .apres.ab{display:block}
 .apres canvas{position:absolute;inset:0;width:100%;height:100%;opacity:.5}
-.apres .tela{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:6vh 8vw;opacity:0;transform:translateX(60px);transition:opacity .6s,transform .7s cubic-bezier(.2,.9,.2,1);pointer-events:none}
+.apres .tela{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:84px 8vw 84px;opacity:0;transform:translateX(60px);transition:opacity .6s,transform .7s cubic-bezier(.2,.9,.2,1);pointer-events:none}
 .apres .tela.ativo{opacity:1;transform:none;pointer-events:auto}
 .apres .tela.saiu{transform:translateX(-60px)}
 .apres .k{font:800 14px Inter;letter-spacing:.16em;text-transform:uppercase;color:#7ff5ea;margin-bottom:18px;display:flex;gap:10px;align-items:center}
-.apres h2{font-size:clamp(36px,6vw,84px);line-height:1;letter-spacing:-.04em;margin:0 0 22px;font-weight:900;max-width:1100px}
-.apres p{font-size:clamp(17px,1.8vw,24px);max-width:900px;color:rgba(255,255,255,.85);margin:0 0 24px}
+.apres .in{transform-origin:left center;will-change:transform}
+.apres h2{font-size:clamp(30px,min(6vw,9vh),84px);line-height:1;letter-spacing:-.04em;margin:0 0 22px;font-weight:900;max-width:1100px}
+.apres p{font-size:clamp(16px,min(1.8vw,3vh),24px);max-width:900px;color:rgba(255,255,255,.85);margin:0 0 24px}
 .apres .pts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;max-width:1100px}
 .apres .pts div{padding:14px 18px;border-radius:16px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);font-size:clamp(14px,1.3vw,18px);opacity:0;transform:translateY(14px);transition:opacity .5s,transform .5s}
 .apres .tela.ativo .pts div{opacity:1;transform:none}
+.apres .pts strong{display:block;color:#7ff5ea;margin-bottom:2px}
 @media (max-width:760px){.apres .pts{grid-template-columns:1fr}}
-.apres .gigante{font-size:clamp(90px,18vw,240px);font-weight:900;letter-spacing:-.06em;line-height:.9;background:linear-gradient(90deg,#7ff5ea,#fff,#b9a6ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.apres .gigante{font-size:clamp(80px,min(18vw,28vh),240px);font-weight:900;letter-spacing:-.06em;line-height:.9;background:linear-gradient(90deg,#7ff5ea,#fff,#b9a6ff);-webkit-background-clip:text;background-clip:text;color:transparent}
 .apres .lista-mes{display:flex;flex-wrap:wrap;gap:10px;max-width:1100px}
 .apres .lista-mes span{padding:10px 16px;border-radius:999px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.16);font-size:clamp(13px,1.2vw,16px);font-weight:600;opacity:0;transform:scale(.9);transition:opacity .4s,transform .4s}
 .apres .tela.ativo .lista-mes span{opacity:1;transform:none}
@@ -819,10 +821,13 @@ function montaApres(){
   T.push(`<div class="k"><svg class="i"><use href="#i-cal"/></svg>${cap(MESES[o0.mes-1])} de ${o0.ano}</div><h2>${dez.length} novidades só neste mês</h2><div class="lista-mes">${dez.map((o,i)=>`<span style="transition-delay:${.1+i*.04}s">${esc(o.titulo)}</span>`).join("")}</div>`);
   MESES_DADOS.slice(1,4).forEach(k=>{const l=D.filter(o=>chaveMes(o)===k);T.push(`<div class="k"><svg class="i"><use href="#i-cal"/></svg>${cap(MESES[k%100-1])} de ${Math.floor(k/100)}</div><h2>${l.length} novidades</h2><div class="lista-mes">${l.map((o,i)=>`<span style="transition-delay:${.1+i*.04}s">${esc(o.titulo)}</span>`).join("")}</div>`)});
   T.push(`<div class="k">E tem muito mais</div><h2>Explore tudo do seu jeito.</h2><p>Cards, linha do tempo, módulos, mapa e lista. Busque qualquer função com Ctrl K.</p><div><button class="btn-apres" id="ap-fim" style="font-size:18px;padding:16px 26px"><svg class="i"><use href="#i-grade"/></svg>Explorar as novidades</button></div>`);
-  $("telas").innerHTML=T.map(h=>`<section class="tela">${h}</section>`).join("");aTelas=[...$("telas").children];
+  $("telas").innerHTML=T.map(h=>`<section class="tela"><div class="in">${h}</div></section>`).join("");aTelas=[...$("telas").children];
   $("ap-fim").onclick=()=>{fechaApres();irExplorar()};
 }
-function vaiTela(i){aI=Math.max(0,Math.min(aTelas.length-1,i));aTelas.forEach((t,k)=>{t.classList.toggle("ativo",k===aI);t.classList.toggle("saiu",k<aI)});$("ap-barra").style.width=((aI+1)/aTelas.length*100)+"%";$("ap-pos").textContent=`${aI+1} / ${aTelas.length}`;
+function ajusta(t){const el=t.querySelector(".in");if(!el)return;el.style.transform="";const cs=getComputedStyle(t),disp=t.clientHeight-parseFloat(cs.paddingTop)-parseFloat(cs.paddingBottom),dispW=t.clientWidth-parseFloat(cs.paddingLeft)-parseFloat(cs.paddingRight),k=Math.min(1,disp/el.scrollHeight,dispW/el.scrollWidth);if(k<1)el.style.transform=`scale(${k})`}
+addEventListener("resize",()=>{if(aTelas[aI])ajusta(aTelas[aI])});
+document.addEventListener("fullscreenchange",()=>setTimeout(()=>{if(aTelas[aI])ajusta(aTelas[aI])},150));
+function vaiTela(i){aI=Math.max(0,Math.min(aTelas.length-1,i));ajusta(aTelas[aI]);aTelas.forEach((t,k)=>{t.classList.toggle("ativo",k===aI);t.classList.toggle("saiu",k<aI)});$("ap-barra").style.width=((aI+1)/aTelas.length*100)+"%";$("ap-pos").textContent=`${aI+1} / ${aTelas.length}`;
   const g=aTelas[aI].querySelector("[data-ap-n]");if(g){const alvo=+g.dataset.apN,t0=performance.now();const f=t=>{const p=Math.min(1,(t-t0)/1600);g.textContent=Math.round(alvo*(1-Math.pow(1-p,4)));if(p<1)requestAnimationFrame(f)};requestAnimationFrame(f)}
   agenda()}
 function agenda(){clearTimeout(aTimer);if(aAuto&&aI<aTelas.length-1)aTimer=setTimeout(()=>vaiTela(aI+1),aTelas[aI].querySelector(".pts,.lista-mes")?9000:5500)}
