@@ -20,7 +20,7 @@ Todo o conteúdo fica em `dados.js`. Copie um bloco, ajuste os campos e faça o 
 | `id` | identificador único, sem acento e com hífens (vira o link) |
 | `titulo`, `resumo` | título e frase curta do card |
 | `mes`, `ano` | mês (1–12) e ano |
-| `modulo` | Recebíveis, Pagamentos, Fiscal, Comercial, Locação, Suprimentos, Obras, Segurança, Financeiro, Cadastros e integrações ou Geral |
+| `modulo` | Recebíveis, Pagamentos, Fiscal, Comercial, Locação, Suprimentos, Obras, Segurança, Financeiro, Contabilidade, Cadastros e integrações ou Geral |
 | `tipo` | Novo módulo, Novo, Melhoria, Correção ou Em testes |
 | `caminho` | onde fica no sistema (opcional) |
 | `html` | texto completo (`<p>`, `<ul><li>`, `<ol><li>`, `<h4>`, `<h5>`, `<strong>`) |

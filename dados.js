@@ -1,12 +1,39 @@
 /* Conteúdo da página de novidades. Para adicionar uma novidade, copie um bloco e ajuste. */
 window.NOVIDADES_META = {
- "atualizado": "09/12/2026",
+ "atualizado": "29/12/2026",
  "destaque": {
   "titulo": "Destaques de dezembro de 2026",
-  "texto": "Novo módulo de Atendimento ao cliente no Portal do Cliente, com assistência técnica, comunicados da obra com registro de ciência e dossiê em PDF. E mais: excluir funil do CRM sem perder negociações, carteira de parcelas e contas a pagar muito mais rápidos, aprovações por vencimento e correções nas baixas do Asaas."
+  "texto": "Três novos módulos: Contabilidade, com arquivos prontos para o contador, DIMOB e informe de IR; Comissão de venda, da proposta ao contas a pagar; e Atendimento ao cliente no Portal do Cliente. E mais: Central de Ajuda com assistente, transferência entre contas, boleto por e-mail, remessa e retorno refeitos e API reformulada."
  }
 };
 window.NOVIDADES = [
+ {
+  "id": "modulo-de-contabilidade",
+  "titulo": "Módulo de Contabilidade",
+  "mes": 12,
+  "ano": 2026,
+  "modulo": "Contabilidade",
+  "tipo": "Novo módulo",
+  "caminho": "Menu Contabilidade",
+  "resumo": "O ERP passa a gerar a contabilidade a partir do que a empresa já lança no financeiro: contas a pagar, recebimentos, repasses e permutas viram lançamentos de débito e crédito. A empresa fecha o período, entrega os arquivos ao contador no formato que ele usa e tira a DIMOB e o informe de IR dos compradores sem planilha à parte.",
+  "html": "<p>O ERP passa a gerar a contabilidade a partir do que a empresa já lança no financeiro: contas a pagar, recebimentos, repasses e permutas viram lançamentos de débito e crédito. A empresa fecha o período, entrega os arquivos ao contador no formato que ele usa e tira a DIMOB e o informe de IR dos compradores sem planilha à parte.</p><h4>As telas do menu Contabilidade</h4><h5>Configurar e ligar</h5><ul><li><strong>Painel</strong>: um cartão por filial com % ligado, pendências, “fechado até” e situação da DIMOB</li><li><strong>Plano de Contas</strong>: árvore por filial, importar a planilha do contador com prévia dos erros, exportar Excel, copiar para outras filiais</li><li><strong>Ligação c/ Financeiro</strong>: para qual conta contábil vai cada plano financeiro e cada conta bancária, com sugestões, troca em lote e exceção por projeto</li></ul><h5>Contabilizar e conferir</h5><ul><li><strong>Contabilização</strong>: gera os lançamentos do período, em regime de caixa ou competência. Pode refazer quantas vezes quiser, sem mexer no que já foi entregue</li><li>Lançamento manual (folha, depreciação, provisões) e saldo de abertura por planilha</li><li><strong>Relatórios Contábeis</strong>: balancete, razão, diário, DRE e balanço patrimonial, em Excel e PDF</li></ul><h5>Fechar e entregar</h5><ul><li><strong>Fecham. de Período</strong>: até a data informada, nada pode ser incluído, alterado, baixado ou estornado. Reabrir exige motivo e fica no histórico</li><li><strong>Arquivos p/ Contador</strong>: lançamentos (Domínio ou CSV), ZIP com os XML das notas, planilha de clientes e fornecedores, extrato em CSV ou OFX</li><li>Cada entrega vira um lote, com “baixar de novo” e “cancelar”</li></ul><h5>Obrigações e informes</h5><ul><li><strong>DIMOB</strong>: apuração por CNPJ, pendências (CPF, CEP, código IBGE), arquivo para o PGD, entrega com recibo e retificação</li><li><strong>Retenções e RET</strong>: IRRF, PIS, COFINS, CSLL, INSS e ISS do mês, e o RET de 4% (ou 1% em habitação de interesse social) com DARF 4095</li><li><strong>Informe Imp. Renda</strong>: informe anual por contrato e comprador, “Baixar todos (ZIP)” e aviso aos compradores por e-mail</li></ul><h4>Para começar a usar</h4><ol><li><strong>Liberar o acesso</strong> Em <strong>Administração › Usuários</strong>, dar acesso à linha <strong>Contabilidade</strong>. O Usuário só consulta; o Gestor configura, contabiliza, fecha o período e entrega a DIMOB. Dá para criar um usuário para o contador com acesso só a esse módulo.</li><li><strong>Configurar a filial</strong> Em <strong>Contabilidade › Painel</strong>, clicar em <strong>Configurar</strong> na filial. O assistente pergunta o que a empresa faz (incorporadora, construtora, locação, serviços), o regime (Caixa ou Competência) e o software do contador.</li><li><strong>Escolher o plano de contas</strong> Modelo pronto, cópia de outra filial ou planilha do contador.</li><li><strong>Conferir a ligação com o financeiro</strong> Usar os botões (“Aceitar todas as sugestões”, “Ligar automaticamente o que falta”, “Criar as contas dos bancos”) e copiar a configuração para as outras filiais.</li></ol><p>Os relatórios contábeis do ERP são uma <strong>prévia</strong> para acompanhamento. A contabilidade oficial continua sendo a do contador, que recebe os arquivos prontos. As baixas automáticas do Asaas entram mesmo com o período fechado; no arquivo retorno, a parcela com data no período fechado vai para “Pagamentos para conferir”.</p>",
+  "tags": []
+ },
+ {
+  "id": "comissao-de-venda",
+  "titulo": "Comissão de venda",
+  "mes": 12,
+  "ano": 2026,
+  "modulo": "Comercial",
+  "tipo": "Novo módulo",
+  "caminho": "Proposta › Equipe de Vendas · Contrato › Comissões · Recebíveis › Comissões",
+  "resumo": "A comissão é lançada na proposta, segue para o contrato e, na aprovação, vira título no contas a pagar para o corretor ou a imobiliária. O sistema trata as duas formas usadas no mercado: comissão paga pela incorporadora e comissão paga pelo comprador, descontada das parcelas dele.",
+  "html": "<p>A comissão é lançada na proposta, segue para o contrato e, na aprovação, vira título no contas a pagar para o corretor ou a imobiliária. O sistema trata as duas formas usadas no mercado: comissão paga pela incorporadora e comissão paga pelo comprador, descontada das parcelas dele.</p><h4>O caminho da comissão</h4><h5>Na proposta (Equipe de Vendas)</h5><ul><li>Corretor e/ou imobiliária, quem recebe, função e o valor em % ou em R$</li><li><strong>Incorporadora paga</strong>: em quantas vezes e o 1º vencimento</li><li><strong>Comprador paga</strong>: escolhe de quais parcelas do cliente sai o desconto; a parcela nasce no contrato só com o que sobra</li><li>Se as comissões não fecham, a proposta não é aprovada</li><li>Botão <strong>Log</strong> com o histórico da proposta, versão por versão</li></ul><h5>No contrato (aba Comissões)</h5><ul><li>Quadros de valor de venda, comissão do comprador, valor do contrato e comissão da incorporadora</li><li>Na aprovação, cada comissão paga pela incorporadora vira um título no contas a pagar (origem “Comissão de Venda”)</li><li>Reprovar o contrato exclui os títulos ainda não aprovados; no distrato o sistema pergunta se exclui ou mantém</li><li>Contrato vindo do CV CRM: a comissão descontada no CV entra como “Comprador paga”</li></ul><h5>Consulta (Recebíveis › Comissões)</h5><ul><li>Filtros por período, quem paga, situação, empreendimento, corretor e imobiliária</li><li>Totais: comissão total, paga pelo comprador, paga pela incorporadora, já paga e a pagar</li><li>Link para o título e exportação em PDF e Excel</li></ul><h5>Pagamento e minuta</h5><ul><li>No título de comissão, número, série e chave da nota ficam sempre editáveis para registrar a nota do corretor</li><li>A Captura de Notas Fiscais liga a nota de mesmo valor ao título de comissão</li><li>Cerca de 25 códigos novos de minuta, como <code>[[comissao_participantes]]</code>, <code>[[comissao_clausula]]</code> e <code>[[fluxo_parcelas_quadro]]</code></li></ul><h4>Para começar a usar</h4><ol><li><strong>Vincular quem recebe</strong> Em <strong>CRM › Cadastros › Imobiliárias/Corretores</strong>, preencher o campo <strong>“Fornecedor que recebe a comissão”</strong> (criar pelo CPF/CNPJ ou escolher da lista). Sem esse vínculo não se lança comissão.</li><li><strong>Definir os parâmetros</strong> Em <strong>Pagamentos › Contas a Pagar › Parâmetros</strong>, bloco “Comissão de venda”, informar o <strong>plano financeiro</strong> e o <strong>tipo de documento</strong> da comissão.</li><li><strong>Lançar na proposta</strong> No quadro <strong>Equipe de Vendas</strong>.</li></ol><p>Contrato gerado pela proposta e ainda não aprovado: condições, unidade e compradores só mudam pela proposta. O caminho é cancelar o contrato gerado, ajustar a proposta e gerar de novo.</p>",
+  "tags": [
+   "Recebíveis",
+   "Pagamentos"
+  ]
+ },
  {
   "id": "atendimento-ao-cliente-no-portal-do-cliente",
   "titulo": "Atendimento ao cliente no Portal do Cliente",
@@ -15,8 +42,8 @@ window.NOVIDADES = [
   "modulo": "Recebíveis",
   "tipo": "Novo módulo",
   "caminho": "Recebíveis › Atendimento · Portal do Cliente",
-  "resumo": "Um canal oficial entre a incorporadora e o comprador, dentro do Portal do Cliente: chamados, conversa com anexos, assistência técnica pós-entrega e comunicados da obra. Ele foi pensado para proteger a empresa: tudo fica registrado, nada pode ser apagado, e o sistema guarda a prova de que o cliente foi informado.",
-  "html": "<p>Um canal oficial entre a incorporadora e o comprador, dentro do Portal do Cliente: chamados, conversa com anexos, assistência técnica pós-entrega e comunicados da obra. Ele foi pensado para proteger a empresa: tudo fica registrado, nada pode ser apagado, e o sistema guarda a prova de que o cliente foi informado.</p><p>Disponível para contratos de venda e de serviço</p><h4>O que muda para a sua empresa</h4><ul><li>Acompanha o cliente durante os cerca de 3 anos de obra, não só na assistência pós-chaves</li><li>Tira o atendimento do WhatsApp pessoal e do e-mail solto: fica tudo no contrato</li><li>Histórico imutável, com data, hora e IP de cada mensagem</li><li>Prova de leitura: a empresa sabe quando o cliente abriu cada resposta</li><li>Dossiê em PDF pronto para o jurídico, Procon ou processo</li><li>Comunicados de obra com “Li e estou ciente” registrado (atrasos, assembleias, cronograma)</li><li>Assistência técnica com garantia por sistema, visita, laudo e aceite</li><li>Indicadores: atrasos, tempo de resposta, tempo de solução e avaliação do cliente</li></ul><h4>O que o cliente faz no portal</h4><h5>Abre um atendimento</h5><ul><li>Sempre ligado a um contrato dele</li><li>Escolhe o assunto: financeiro, documentos, cadastro, dúvidas da obra, personalização, vistoria e chaves, assistência técnica, cessão, distrato, reclamação…</li><li>Envia fotos, vídeos, PDF e documentos</li></ul><h5>Acompanha e conversa</h5><ul><li>Vê as respostas em formato de conversa e responde</li><li>Confirma quando o problema foi resolvido, ou contesta</li><li>Avalia o atendimento de 1 a 5 estrelas</li><li>Lê os comunicados da obra e dá ciência</li></ul><h4>O que a empresa faz no ERP</h4><p>Em Recebíveis › Atendimento.</p><h5>Fila organizada por risco</h5><ul><li>Primeiro o que passou do prazo, depois o cliente que está esperando resposta</li><li>Contador no menu com quantos aguardam a empresa</li><li>Filtros por tipo, setor, empreendimento e responsável</li><li>Assuntos sensíveis (distrato, cessão, reclamação) entram destacados e com prioridade alta</li></ul><h5>Responde com controle</h5><ul><li>Mensagem ao cliente ou <strong>nota interna</strong>, que o cliente nunca vê</li><li>Respostas prontas revisadas uma vez e reutilizadas pela equipe</li><li>Define responsável, setor, prioridade e prazo interno</li><li>A empresa também pode abrir um atendimento para o cliente (pendência de documento, por exemplo)</li><li>Aba <strong>Atendimentos</strong> dentro do contrato, com todo o histórico do cliente</li></ul><h5>Assistência técnica</h5><ul><li>Antes de abrir, o cliente lê a orientação do manual do proprietário e confirma que leu</li><li>Foto ou vídeo obrigatório</li><li>Garantia calculada pela entrega do bloco e pelo prazo de cada sistema (hidráulica, elétrica, impermeabilização…), visível só para a equipe</li><li>Agendamento de visita, laudo técnico e resultado procedente ou improcedente, com motivo (mau uso, falta de manutenção, reforma do proprietário, fora da garantia…)</li></ul><h5>Proteção da empresa</h5><ul><li>Mensagem enviada não pode ser editada nem apagada, nem pela empresa</li><li>O cliente vê só o setor que atende, nunca o nome do atendente nem o prazo interno</li><li>O aviso por e-mail não leva o conteúdo: o cliente lê no portal, onde a leitura fica registrada</li><li>Encerramento por aceite tácito quando o cliente não se manifesta no prazo</li><li>Reabertura só dentro do prazo definido pela empresa; depois disso, abre-se um novo atendimento, ligado ao anterior</li><li>Arquivos com código de integridade gravado no envio, entregues só a quem tem direito</li></ul><h4>Para começar a usar</h4><ol><li><strong>Configurar o atendimento</strong> Em Recebíveis › Atendimento › Configurações, informe o e-mail da central de atendimento e confira os prazos (aceite tácito, reabertura, limite de chamados por contrato).</li><li><strong>Conferir os sistemas da assistência técnica</strong> O sistema já vem com 12 sistemas e prazos de referência da NBR 15575. Ajuste prazos e textos conforme o manual do proprietário de cada empreendimento.</li><li><strong>Preencher a data de entrega dos blocos</strong> Nos empreendimentos já entregues. É dela que o sistema calcula a garantia.</li><li><strong>Avisar os compradores</strong> O atendimento passa a ser pelo Portal do Cliente.</li></ol><p>Nesta primeira versão o módulo atende os <strong>contratos de compra e venda e de serviço</strong>. Os chamados de locação no portal (inquilino e proprietário) são o próximo passo.</p>",
+  "resumo": "Um canal oficial entre a incorporadora e o comprador, dentro do Portal do Cliente: chamados, conversa com anexos, assistência técnica pós-entrega e comunicados da obra. Tudo fica registrado, nada pode ser apagado, e o sistema guarda a prova de que o cliente foi informado.",
+  "html": "<p>Um canal oficial entre a incorporadora e o comprador, dentro do Portal do Cliente: chamados, conversa com anexos, assistência técnica pós-entrega e comunicados da obra. Tudo fica registrado, nada pode ser apagado, e o sistema guarda a prova de que o cliente foi informado.</p><p>Disponível para contratos de venda e de serviço</p><h4>O que o cliente faz no portal</h4><h5>Abre um atendimento</h5><ul><li>Sempre ligado a um contrato dele</li><li>Escolhe o assunto: financeiro, documentos, cadastro, dúvidas da obra, personalização, vistoria e chaves, assistência técnica, cessão, distrato, reclamação…</li><li>Envia fotos, vídeos, PDF e documentos</li></ul><h5>Acompanha e conversa</h5><ul><li>Vê as respostas em formato de conversa e responde</li><li>Confirma quando o problema foi resolvido, ou contesta</li><li>Avalia o atendimento de 1 a 5 estrelas</li><li>Lê os comunicados da obra e dá ciência</li></ul><h4>O que a empresa faz no ERP</h4><p>Em Recebíveis › Atendimento.</p><h5>Fila organizada por risco</h5><ul><li>Primeiro o que passou do prazo, depois o cliente que está esperando resposta</li><li>Contador no menu com quantos aguardam a empresa</li><li>Filtros por tipo, setor, empreendimento e responsável</li><li>Assuntos sensíveis (distrato, cessão, reclamação) entram destacados e com prioridade alta</li></ul><h5>Responde com controle</h5><ul><li>Mensagem ao cliente ou <strong>nota interna</strong>, que o cliente nunca vê</li><li>Respostas prontas revisadas uma vez e reutilizadas pela equipe</li><li>Define responsável, setor, prioridade e prazo interno</li><li>A empresa também pode abrir um atendimento para o cliente (pendência de documento, por exemplo)</li><li>Aba <strong>Atendimentos</strong> dentro do contrato, com todo o histórico do cliente</li></ul><h5>Assistência técnica</h5><ul><li>Antes de abrir, o cliente lê a orientação do manual do proprietário e confirma que leu</li><li>Foto ou vídeo obrigatório</li><li>Garantia calculada pela entrega do bloco e pelo prazo de cada sistema (hidráulica, elétrica, impermeabilização…), visível só para a equipe</li><li>Agendamento de visita, laudo técnico e resultado procedente ou improcedente, com motivo (mau uso, falta de manutenção, reforma do proprietário, fora da garantia…)</li></ul><h5>Proteção da empresa</h5><ul><li>Mensagem enviada não pode ser editada nem apagada, nem pela empresa</li><li>O cliente vê só o setor que atende, nunca o nome do atendente nem o prazo interno</li><li>O aviso por e-mail não leva o conteúdo: o cliente lê no portal, onde a leitura fica registrada</li><li>Encerramento por aceite tácito quando o cliente não se manifesta no prazo</li><li>Reabertura só dentro do prazo definido pela empresa; depois disso, abre-se um novo atendimento, ligado ao anterior</li><li>Arquivos com código de integridade gravado no envio, entregues só a quem tem direito</li></ul><h4>Para começar a usar</h4><ol><li><strong>Configurar o atendimento</strong> Em Recebíveis › Atendimento › Configurações, informe o e-mail da central de atendimento e confira os prazos (aceite tácito, reabertura, limite de chamados por contrato).</li><li><strong>Conferir os sistemas da assistência técnica</strong> O sistema já vem com 12 sistemas e prazos de referência da NBR 15575. Ajuste prazos e textos conforme o manual do proprietário de cada empreendimento.</li><li><strong>Preencher a data de entrega dos blocos</strong> Nos empreendimentos já entregues. É dela que o sistema calcula a garantia.</li><li><strong>Avisar os compradores</strong> O atendimento passa a ser pelo Portal do Cliente.</li></ol><p>Nesta primeira versão o módulo atende os <strong>contratos de compra e venda e de serviço</strong>. Os chamados de locação no portal (inquilino e proprietário) são o próximo passo.</p>",
   "tags": [
    "Portal do Cliente"
   ]
@@ -30,7 +57,7 @@ window.NOVIDADES = [
   "tipo": "Novo",
   "caminho": "Portal do Cliente · Recebíveis › Atendimento",
   "resumo": "O comprador abre a assistência pelo portal com fotos ou vídeos, depois de ler a orientação do manual do proprietário. A equipe vê se o item está dentro da garantia, agenda a visita e registra o laudo, com resultado procedente ou improcedente.",
-  "html": "<p>O comprador abre a assistência pelo portal com fotos ou vídeos, depois de ler a orientação do manual do proprietário. A equipe vê se o item está dentro da garantia, agenda a visita e registra o laudo, com resultado procedente ou improcedente.</p><p>Ver o módulo de Atendimento completo</p>",
+  "html": "<p>O comprador abre a assistência pelo portal com fotos ou vídeos, depois de ler a orientação do manual do proprietário. A equipe vê se o item está dentro da garantia, agenda a visita e registra o laudo, com resultado procedente ou improcedente.</p>",
   "tags": [
    "Portal do Cliente"
   ]
@@ -62,6 +89,194 @@ window.NOVIDADES = [
   "tags": []
  },
  {
+  "id": "informe-de-imposto-de-renda-do-comprador",
+  "titulo": "Informe de Imposto de Renda do comprador",
+  "mes": 12,
+  "ano": 2026,
+  "modulo": "Contabilidade",
+  "tipo": "Novo",
+  "caminho": "Contabilidade › Informe Imp. Renda · Portal do Cliente",
+  "resumo": "Informe anual para a ficha de Bens e Direitos, com quadro mês a mês de principal, correção, juros, descontos e total pago até 31/12, dividido pela participação de cada comprador.",
+  "html": "<p>Informe anual para a ficha de Bens e Direitos, com quadro mês a mês de principal, correção, juros, descontos e total pago até 31/12, dividido pela participação de cada comprador.</p><ul><li>Sai pela Contabilidade (com “Baixar todos (ZIP)”) e pelo contrato, no botão da impressora</li><li>No <strong>Portal do Cliente</strong>, o próprio comprador escolhe o ano e baixa o PDF</li><li>“Avisar compradores por e-mail” manda o link do portal</li></ul>",
+  "tags": [
+   "Portal do Cliente"
+  ]
+ },
+ {
+  "id": "transferencia-entre-contas",
+  "titulo": "Transferência entre contas",
+  "mes": 12,
+  "ano": 2026,
+  "modulo": "Pagamentos",
+  "tipo": "Novo",
+  "caminho": "Pagamentos › Transf. entre Contas",
+  "resumo": "Em Pagamentos › Transf. entre Contas, um clique tira dinheiro de uma conta e põe em outra da mesma empresa, já pago na origem e já recebido no destino.",
+  "html": "<p>Em <strong>Pagamentos › Transf. entre Contas</strong>, um clique tira dinheiro de uma conta e põe em outra da mesma empresa, já pago na origem e já recebido no destino.</p><ul><li>Aparece no extrato, no saldo, no fluxo de caixa e na conciliação</li><li>Nos relatórios por plano financeiro, a saída e a entrada se anulam</li><li>Excluir desfaz as duas pontas juntas</li></ul>",
+  "tags": []
+ },
+ {
+  "id": "competencia-no-contas-a-pagar",
+  "titulo": "Competência no contas a pagar",
+  "mes": 12,
+  "ano": 2026,
+  "modulo": "Pagamentos",
+  "tipo": "Novo",
+  "caminho": "",
+  "resumo": "Campo novo para o mês a que a despesa pertence, quando ele é diferente da emissão. É a data usada na contabilidade por competência. Também aparece ao gerar o título em Suprimentos › Documentos.",
+  "html": "<p>Campo novo para o mês a que a despesa pertence, quando ele é diferente da emissão. É a data usada na contabilidade por competência. Também aparece ao gerar o título em Suprimentos › Documentos.</p>",
+  "tags": [
+   "Contabilidade"
+  ]
+ },
+ {
+  "id": "permuta-de-unidades-em-lote",
+  "titulo": "Permuta de unidades em lote",
+  "mes": 12,
+  "ano": 2026,
+  "modulo": "Recebíveis",
+  "tipo": "Novo",
+  "caminho": "",
+  "resumo": "Na tabela de unidades do bloco, marque várias unidades e clique em Permutar. Informe permutante, data, número do contrato e valor (o mesmo por unidade ou um total dividido igualmente). A permuta entra na DIMOB do ano.",
+  "html": "<p>Na tabela de unidades do bloco, marque várias unidades e clique em <strong>Permutar</strong>. Informe permutante, data, número do contrato e valor (o mesmo por unidade ou um total dividido igualmente). A permuta entra na DIMOB do ano.</p>",
+  "tags": [
+   "Contabilidade"
+  ]
+ },
+ {
+  "id": "ir-retido-pelo-locatario-sobre-o-aluguel",
+  "titulo": "IR retido pelo locatário sobre o aluguel",
+  "mes": 12,
+  "ano": 2026,
+  "modulo": "Locação",
+  "tipo": "Novo",
+  "caminho": "",
+  "resumo": "Nova opção no contrato de locação: “Locatário (PJ) retém IR do proprietário (PF)?”, com deduções opcionais de taxa de administração, IPTU e condomínio. O boleto sai pelo aluguel líquido do IR (DARF 3208), e o repasse, o extrato do proprietário e o portal mostram o IR retido.",
+  "html": "<p>Nova opção no contrato de locação: <strong>“Locatário (PJ) retém IR do proprietário (PF)?”</strong>, com deduções opcionais de taxa de administração, IPTU e condomínio. O boleto sai pelo aluguel líquido do IR (DARF 3208), e o repasse, o extrato do proprietário e o portal mostram o IR retido.</p>",
+  "tags": []
+ },
+ {
+  "id": "convenio-de-cobranca-configurado-na-conta-bancaria",
+  "titulo": "Convênio de cobrança configurado na conta bancária",
+  "mes": 12,
+  "ano": 2026,
+  "modulo": "Recebíveis",
+  "tipo": "Novo",
+  "caminho": "Conta bancária › Convênio de cobrança",
+  "resumo": "Na conta bancária, o quadro Convênio de cobrança mostra o resumo e o botão Configurar convênio. Ao salvar, o convênio é cadastrado direto na plataforma de boletos.",
+  "html": "<p>Na conta bancária, o quadro <strong>Convênio de cobrança</strong> mostra o resumo e o botão <strong>Configurar convênio</strong>. Ao salvar, o convênio é cadastrado direto na plataforma de boletos.</p><ul><li>A janela mostra só os campos que aquele banco usa, com dica em cada um</li><li>Alteração mostra o antes e depois e fica no histórico</li><li>Depois que a conta gerou boletos, o código do beneficiário fica travado</li></ul>",
+  "tags": []
+ },
+ {
+  "id": "e-mail-do-boleto-ao-cliente",
+  "titulo": "E-mail do boleto ao cliente",
+  "mes": 12,
+  "ano": 2026,
+  "modulo": "Recebíveis",
+  "tipo": "Novo",
+  "caminho": "",
+  "resumo": "O boleto vai por e-mail para o cliente, com o botão “Visualizar boleto” e o link do Portal do Cliente.",
+  "html": "<p>O boleto vai por e-mail para o cliente, com o botão “Visualizar boleto” e o link do Portal do Cliente.</p><ul><li>Opção nova no cadastro do agente: <strong>“Receber boleto por e-mail”</strong>; na remessa, a coluna “Enviar e-mail” já vem marcada</li><li>Envio manual pela parcela (lápis › <strong>E-mail do boleto</strong>), com destinatário e cópia editáveis</li><li>Histórico de envios por parcela, com “Ver” e “Reenviar”</li></ul>",
+  "tags": []
+ },
+ {
+  "id": "e-mail-de-envio-proprio-por-empresa",
+  "titulo": "E-mail de envio próprio por empresa",
+  "mes": 12,
+  "ano": 2026,
+  "modulo": "Geral",
+  "tipo": "Novo",
+  "caminho": "Administração › Empresas › E-mail de envio",
+  "resumo": "Em Administração › Empresas › E-mail de envio, o administrador pode usar o servidor de e-mail (SMTP) da própria empresa, por CNPJ, com teste obrigatório ao salvar. Sem ele, os e-mails saem pela plataforma em nome da empresa.",
+  "html": "<p>Em <strong>Administração › Empresas › E-mail de envio</strong>, o administrador pode usar o servidor de e-mail (SMTP) da própria empresa, por CNPJ, com teste obrigatório ao salvar. Sem ele, os e-mails saem pela plataforma em nome da empresa.</p>",
+  "tags": []
+ },
+ {
+  "id": "sincronizar-a-conta-asaas-na-conciliacao",
+  "titulo": "Sincronizar a conta Asaas na conciliação",
+  "mes": 12,
+  "ano": 2026,
+  "modulo": "Pagamentos",
+  "tipo": "Novo",
+  "caminho": "",
+  "resumo": "Na conciliação da conta Asaas, o “Importar OFX” virou “Sincronizar com o Asaas”, que busca o extrato do período direto do Asaas, sem duplicar o que já entrou.",
+  "html": "<p>Na conciliação da conta Asaas, o “Importar OFX” virou <strong>“Sincronizar com o Asaas”</strong>, que busca o extrato do período direto do Asaas, sem duplicar o que já entrou.</p><ul><li>Tarifas (boleto, Pix, cartão, mensageria, nota) viram um título por tarifa, já aprovado, baixado e conciliado</li><li>Configurar em Administração › Empresas › Integração Asaas: fornecedor das tarifas e plano financeiro por tipo</li></ul>",
+  "tags": []
+ },
+ {
+  "id": "memoria-de-calculo-da-correcao",
+  "titulo": "Memória de cálculo da correção",
+  "mes": 12,
+  "ano": 2026,
+  "modulo": "Recebíveis",
+  "tipo": "Novo",
+  "caminho": "",
+  "resumo": "No detalhe da parcela, um quadro mês a mês com índice, variação, acumulado e valor corrigido, inclusive fases pré e pós-chaves e defasagem. Avisa mês sem índice e teto ou trava aplicados.",
+  "html": "<p>No detalhe da parcela, um quadro mês a mês com índice, variação, acumulado e valor corrigido, inclusive fases pré e pós-chaves e defasagem. Avisa mês sem índice e teto ou trava aplicados.</p>",
+  "tags": []
+ },
+ {
+  "id": "central-de-ajuda-com-assistente",
+  "titulo": "Central de Ajuda com assistente",
+  "mes": 12,
+  "ano": 2026,
+  "modulo": "Geral",
+  "tipo": "Novo",
+  "caminho": "Botão “Central de Ajuda”, no topo de todas as telas",
+  "resumo": "Botão azul Central de Ajuda no topo de todas as telas.",
+  "html": "<p>Botão azul <strong>Central de Ajuda</strong> no topo de todas as telas.</p><ul><li>Assistente que responde a partir dos artigos e já sabe de qual tela o usuário veio</li><li>Cerca de 411 artigos cobrindo todos os módulos, com “Abrir a tela” e artigos relacionados</li><li><strong>Aprenda o sistema</strong>: cada módulo tela por tela, com progresso de leitura, bom para quem está chegando na empresa</li></ul>",
+  "tags": []
+ },
+ {
+  "id": "api-reformulada-e-tela-de-integracoes",
+  "titulo": "API reformulada e tela de Integrações",
+  "mes": 12,
+  "ano": 2026,
+  "modulo": "Cadastros e integrações",
+  "tipo": "Novo",
+  "caminho": "Configurações › Integrações (API)",
+  "resumo": "Em Configurações › Integrações (API), o administrador cria chaves por aplicativo, com permissão por recurso, filiais, IPs permitidos, validade e limite de chamadas. Tem log de requisições e a aba Documentação.",
+  "html": "<p>Em <strong>Configurações › Integrações (API)</strong>, o administrador cria chaves por aplicativo, com permissão por recurso, filiais, IPs permitidos, validade e limite de chamadas. Tem log de requisições e a aba Documentação.</p><ul><li>CRM: funis, contatos, empresas, negociações, tarefas e propostas</li><li>Recebíveis: empreendimentos, contratos, parcelas e e-mail do boleto</li><li>Pagamentos: títulos (consultar, aprovar, reprovar) e parcelas</li><li>Suprimentos: solicitações, orçamentos, pedidos, contratos de compras e medições</li><li>Cadastros: empresas, agentes, projetos, plano financeiro, insumos e unidades</li></ul>",
+  "tags": []
+ },
+ {
+  "id": "vincular-nota-recebida-a-um-titulo-ja-lancado",
+  "titulo": "Vincular nota recebida a um título já lançado",
+  "mes": 12,
+  "ano": 2026,
+  "modulo": "Fiscal",
+  "tipo": "Novo",
+  "caminho": "Notas Recebidas › Vincular a título",
+  "resumo": "Em Notas Recebidas, Vincular a título lista os títulos do mesmo fornecedor que ainda não têm nota e só libera os que conferem. Em título aprovado, grava número, série e chave e anexa o XML e o PDF, sem mexer nos valores.",
+  "html": "<p>Em Notas Recebidas, <strong>Vincular a título</strong> lista os títulos do mesmo fornecedor que ainda não têm nota e só libera os que conferem. Em título aprovado, grava número, série e chave e anexa o XML e o PDF, sem mexer nos valores.</p>",
+  "tags": [
+   "Pagamentos"
+  ]
+ },
+ {
+  "id": "ciencia-da-operacao-para-nf-e-sem-xml-completo",
+  "titulo": "Ciência da operação para NF-e sem XML completo",
+  "mes": 12,
+  "ano": 2026,
+  "modulo": "Fiscal",
+  "tipo": "Novo",
+  "caminho": "",
+  "resumo": "O sistema explica e registra a ciência da operação. Depois, Verificar agora confere se a Receita já liberou o XML, e o lançamento segue sozinho. Nota manifestada como desconhecida avisa que não deve ser lançada.",
+  "html": "<p>O sistema explica e registra a ciência da operação. Depois, <strong>Verificar agora</strong> confere se a Receita já liberou o XML, e o lançamento segue sozinho. Nota manifestada como desconhecida avisa que não deve ser lançada.</p>",
+  "tags": []
+ },
+ {
+  "id": "arquivo-retorno-no-painel-de-pagamentos",
+  "titulo": "Arquivo retorno no Painel de Pagamentos",
+  "mes": 12,
+  "ano": 2026,
+  "modulo": "Pagamentos",
+  "tipo": "Novo",
+  "caminho": "Painel de Pagamentos › Upload Retorno",
+  "resumo": "Botão Upload Retorno: a parcela com pagamento confirmado pelo banco é baixada sozinha, e a recusada volta ao painel com o motivo, para ir numa próxima remessa.",
+  "html": "<p>Botão <strong>Upload Retorno</strong>: a parcela com pagamento confirmado pelo banco é baixada sozinha, e a recusada volta ao painel com o motivo, para ir numa próxima remessa.</p>",
+  "tags": []
+ },
+ {
   "id": "excluir-funil-do-crm",
   "titulo": "Excluir funil do CRM",
   "mes": 12,
@@ -71,6 +286,102 @@ window.NOVIDADES = [
   "caminho": "",
   "resumo": "O gestor pode excluir um funil que não usa mais sem perder nenhuma negociação: todas elas (em andamento, ganhas e perdidas) passam para outro funil.",
   "html": "<p>O gestor pode excluir um funil que não usa mais sem perder nenhuma negociação: todas elas (em andamento, ganhas e perdidas) passam para outro funil.</p> <ul><li>O gestor confere, etapa por etapa, para onde cada grupo de negociações vai antes de confirmar</li> <li>O sistema já sugere a etapa de mesmo nome no funil de destino</li> <li>A empresa sempre fica com pelo menos um funil</li></ul>",
+  "tags": []
+ },
+ {
+  "id": "espelho-de-vendas-em-pdf",
+  "titulo": "Espelho de vendas em PDF",
+  "mes": 12,
+  "ano": 2026,
+  "modulo": "Comercial",
+  "tipo": "Novo",
+  "caminho": "",
+  "resumo": "Botão Gerar PDF no espelho, em paisagem, respeitando os filtros de empreendimento, bloco e situação.",
+  "html": "<p>Botão <strong>Gerar PDF</strong> no espelho, em paisagem, respeitando os filtros de empreendimento, bloco e situação.</p>",
+  "tags": []
+ },
+ {
+  "id": "negociacao-responsavel-mudar-de-funil-e-excluir",
+  "titulo": "Negociação: responsável, mudar de funil e excluir",
+  "mes": 12,
+  "ano": 2026,
+  "modulo": "Comercial",
+  "tipo": "Novo",
+  "caminho": "",
+  "resumo": "Escolha o responsável principal, mude a negociação de funil e exclua as que ainda não têm proposta.",
+  "html": "<p>Escolha o responsável principal, mude a negociação de funil e exclua as que ainda não têm proposta.</p><ul><li>Estrela para tornar alguém o responsável principal</li><li><strong>Mudar de funil</strong> leva a negociação para a 1ª etapa do funil escolhido</li><li>Excluir negociação: só gestor e só sem proposta</li><li>Com itens, o valor total passa a ser a soma deles</li></ul>",
+  "tags": []
+ },
+ {
+  "id": "processo-judicial-na-locacao",
+  "titulo": "Processo judicial na Locação",
+  "mes": 12,
+  "ano": 2026,
+  "modulo": "Locação",
+  "tipo": "Novo",
+  "caminho": "",
+  "resumo": "“Abrir processo judicial” no contrato, com número, advogado, comarca, vara, custas e honorários, e encerramento como perdido ou cancelado. Contrato com processo em andamento sai da fila de cobrança.",
+  "html": "<p>“Abrir processo judicial” no contrato, com número, advogado, comarca, vara, custas e honorários, e encerramento como perdido ou cancelado. Contrato com processo em andamento sai da fila de cobrança.</p>",
+  "tags": []
+ },
+ {
+  "id": "gerar-documento-e-cancelar-repasse",
+  "titulo": "Gerar documento e cancelar repasse",
+  "mes": 12,
+  "ano": 2026,
+  "modulo": "Locação",
+  "tipo": "Novo",
+  "caminho": "",
+  "resumo": "Documentos gerados direto do contrato aprovado, cancelamento de repasse com motivo e mais controle no cadastro do imóvel.",
+  "html": "<p>Documentos gerados direto do contrato aprovado, cancelamento de repasse com motivo e mais controle no cadastro do imóvel.</p><ul><li><strong>Gerar documento</strong> (recibo, termo de chaves…) direto do contrato aprovado, inclusive rescindido</li><li><strong>Cancelar repasse</strong> pelo gestor, com motivo; fechar e reabrir repasse exigem gestor</li><li>Imóvel: alterar a participação dos proprietários, suspender, reativar ou excluir a administração</li><li>Tipo de imóvel cadastrável em Cadastros Auxiliares</li></ul>",
+  "tags": []
+ },
+ {
+  "id": "administrador-desliga-a-verificacao-em-duas-etapas",
+  "titulo": "Administrador desliga a verificação em duas etapas",
+  "mes": 12,
+  "ano": 2026,
+  "modulo": "Segurança",
+  "tipo": "Novo",
+  "caminho": "Gerenciar Usuários › ícone de escudo",
+  "resumo": "Em Gerenciar Usuários, o ícone de escudo vermelho desliga o 2FA de outro usuário, por exemplo quando a pessoa perde o celular. Fica registrado no log.",
+  "html": "<p>Em Gerenciar Usuários, o ícone de escudo vermelho desliga o 2FA de outro usuário, por exemplo quando a pessoa perde o celular. Fica registrado no log.</p>",
+  "tags": []
+ },
+ {
+  "id": "remessa-de-boletos-refeita",
+  "titulo": "Remessa de boletos refeita",
+  "mes": 12,
+  "ano": 2026,
+  "modulo": "Recebíveis",
+  "tipo": "Melhoria",
+  "caminho": "",
+  "resumo": "A remessa gera em blocos curtos, com andamento na tela (“Gerando boletos: 120 de 500”), até 1.000 parcelas.",
+  "html": "<p>A remessa gera em blocos curtos, com andamento na tela (“Gerando boletos: 120 de 500”), até 1.000 parcelas.</p><ul><li><strong>Um boleto recusado não trava mais a remessa</strong>: a parcela fica de fora, com o motivo na coluna Erro e no histórico do contrato</li><li>Se a internet cair, basta gerar de novo: os boletos já gerados são aproveitados</li><li>Dados do cliente vão sem acento e no tamanho que o banco aceita, sem mexer no cadastro</li></ul>",
+  "tags": []
+ },
+ {
+  "id": "retorno-de-boletos-refeito",
+  "titulo": "Retorno de boletos refeito",
+  "mes": 12,
+  "ano": 2026,
+  "modulo": "Recebíveis",
+  "tipo": "Melhoria",
+  "caminho": "",
+  "resumo": "Andamento na tela, resumo do que foi baixado e um quadro com os pagamentos para conferir.",
+  "html": "<p>Andamento na tela, resumo do que foi baixado e um quadro com os pagamentos para conferir.</p><ul><li>Andamento na tela e arquivos .ret, .crt e .txt de até 20 MB</li><li>Resumo com as parcelas baixadas e o quadro <strong>“Pagamentos para conferir”</strong> (boleto pago sem parcela, possível duplicidade, período fechado)</li><li>Reenviar o mesmo arquivo não baixa duas vezes; “Continuar processamento” se parar no meio</li></ul>",
+  "tags": []
+ },
+ {
+  "id": "aprovacoes-financeiras-por-vencimento",
+  "titulo": "Aprovações financeiras por vencimento",
+  "mes": 12,
+  "ano": 2026,
+  "modulo": "Pagamentos",
+  "tipo": "Melhoria",
+  "caminho": "",
+  "resumo": "A tela de aprovação de títulos agora mostra o que vence primeiro.",
+  "html": "<p>A tela de aprovação de títulos agora mostra o que vence primeiro.</p><ul><li>Período por <strong>vencimento</strong> (padrão) ou por emissão</li><li>Coluna <strong>1º Vencimento</strong>; quando o título tem mais parcelas, o selo “+N” mostra todas, com data e valor</li><li>Na aprovação em lote, os títulos recusados aparecem com o motivo</li></ul>",
   "tags": []
  },
  {
@@ -84,6 +395,32 @@ window.NOVIDADES = [
   "resumo": "Quando o cliente pagou uma parcela do contrato em mais de uma cobrança avulsa, agora dá para usar todas na baixa, desde que a soma feche o valor da parcela. Cada recebimento continua com a sua conciliação.",
   "html": "<p>Quando o cliente pagou uma parcela do contrato em mais de uma cobrança avulsa, agora dá para usar todas na baixa, desde que a soma feche o valor da parcela. Cada recebimento continua com a sua conciliação.</p>",
   "tags": []
+ },
+ {
+  "id": "aditivo-em-contrato-aprovado",
+  "titulo": "Aditivo em contrato aprovado",
+  "mes": 12,
+  "ano": 2026,
+  "modulo": "Recebíveis",
+  "tipo": "Melhoria",
+  "caminho": "",
+  "resumo": "Agora é possível incluir e excluir condição de aditivo em contrato já aprovado.",
+  "html": "<p>Agora é possível incluir e excluir condição de aditivo em contrato já aprovado.</p>",
+  "tags": []
+ },
+ {
+  "id": "vencimento-no-fim-de-semana-sem-multa",
+  "titulo": "Vencimento no fim de semana sem multa",
+  "mes": 12,
+  "ano": 2026,
+  "modulo": "Recebíveis",
+  "tipo": "Melhoria",
+  "caminho": "",
+  "resumo": "Parcela que vence no sábado ou no domingo pode ser paga até a segunda-feira sem multa, na venda e na locação.",
+  "html": "<p>Parcela que vence no sábado ou no domingo pode ser paga até a segunda-feira sem multa, na venda e na locação.</p>",
+  "tags": [
+   "Locação"
+  ]
  },
  {
   "id": "nfs-e-nacional-sem-inscricao-municipal",
@@ -107,6 +444,18 @@ window.NOVIDADES = [
   "caminho": "",
   "resumo": "Ao filtrar ou trocar o período, o resultado aparece coberto com o aviso Atualizando... até os dados novos chegarem, para ninguém ler números antigos achando que já são os novos. Se a pessoa filtrar de novo antes de terminar, vale só o último filtro.",
   "html": "<p>Ao filtrar ou trocar o período, o resultado aparece coberto com o aviso <strong>Atualizando...</strong> até os dados novos chegarem, para ninguém ler números antigos achando que já são os novos. Se a pessoa filtrar de novo antes de terminar, vale só o último filtro.</p>",
+  "tags": []
+ },
+ {
+  "id": "anexo-recusado-diz-o-motivo",
+  "titulo": "Anexo recusado diz o motivo",
+  "mes": 12,
+  "ano": 2026,
+  "modulo": "Geral",
+  "tipo": "Melhoria",
+  "caminho": "",
+  "resumo": "No lugar de “Erro salvar Arquivo, recarregue a página”, aparece o motivo real: tamanho, tipo, conteúdo ou arquivo vazio.",
+  "html": "<p>No lugar de “Erro salvar Arquivo, recarregue a página”, aparece o motivo real: tamanho, tipo, conteúdo ou arquivo vazio.</p>",
   "tags": []
  },
  {
@@ -143,18 +492,44 @@ window.NOVIDADES = [
   "caminho": "",
   "resumo": "O filtro Tipo Contrato/Cobrança ganhou a opção Locação, para ver só as parcelas dos contratos de locação.",
   "html": "<p>O filtro <strong>Tipo Contrato/Cobrança</strong> ganhou a opção Locação, para ver só as parcelas dos contratos de locação.</p>",
-  "tags": []
+  "tags": [
+   "Locação"
+  ]
  },
  {
-  "id": "aprovacoes-financeiras-por-vencimento",
-  "titulo": "Aprovações financeiras por vencimento",
+  "id": "conciliacao-bancaria-mais-clara",
+  "titulo": "Conciliação bancária mais clara",
   "mes": 12,
   "ano": 2026,
   "modulo": "Pagamentos",
   "tipo": "Melhoria",
   "caminho": "",
-  "resumo": "A tela de aprovação de títulos agora mostra o que vence primeiro.",
-  "html": "<p>A tela de aprovação de títulos agora mostra o que vence primeiro.</p> <ul><li>Período por <strong>vencimento</strong> (padrão) ou por emissão</li> <li>Coluna <strong>1º Vencimento</strong>; quando o título tem mais parcelas, o selo “+N” mostra todas, com data e valor</li> <li>Lista ordenada pelo vencimento mais próximo</li></ul>",
+  "resumo": "A importação de OFX diz quantos lançamentos são novos e quantos já existiam. Desfazer a conciliação avisa que a baixa não é desfeita e mostra o número de cada parcela.",
+  "html": "<p>A importação de OFX diz quantos lançamentos são novos e quantos já existiam. Desfazer a conciliação avisa que a baixa não é desfeita e mostra o número de cada parcela.</p>",
+  "tags": []
+ },
+ {
+  "id": "importar-orcamento-por-planilha",
+  "titulo": "Importar orçamento por planilha",
+  "mes": 12,
+  "ano": 2026,
+  "modulo": "Suprimentos",
+  "tipo": "Melhoria",
+  "caminho": "",
+  "resumo": "Avisa as unidades de medida que não existem no cadastro e só deixa salvar depois de escolher. A lista segue a ordem etapa › subetapa › item, com total no rodapé. Planilhas com mais de 100 linhas funcionam.",
+  "html": "<p>Avisa as unidades de medida que não existem no cadastro e só deixa salvar depois de escolher. A lista segue a ordem etapa › subetapa › item, com total no rodapé. Planilhas com mais de 100 linhas funcionam.</p>",
+  "tags": []
+ },
+ {
+  "id": "propostas-nova-versao-e-aprovacao-pelo-gestor",
+  "titulo": "Propostas: nova versão e aprovação pelo gestor",
+  "mes": 12,
+  "ano": 2026,
+  "modulo": "Comercial",
+  "tipo": "Melhoria",
+  "caminho": "",
+  "resumo": "A nova versão leva comissões e anexos, e só o gestor do comercial aprova.",
+  "html": "<p>A nova versão leva comissões e anexos, e só o gestor do comercial aprova.</p><ul><li>Só o gestor do comercial aprova</li><li><strong>Gerar nova versão</strong> copia comissões e anexos e libera a reserva da versão anterior</li><li>Proposta aprovada não pode ser excluída sem reabrir</li><li>O espelho permite criar proposta em unidade reservada, com aviso</li></ul>",
   "tags": []
  },
  {
@@ -167,6 +542,108 @@ window.NOVIDADES = [
   "caminho": "",
   "resumo": "A impressão da proposta deixou de mostrar o valor de tabela da unidade. O cliente vê só as condições propostas.",
   "html": "<p>A impressão da proposta deixou de mostrar o valor de tabela da unidade. O cliente vê só as condições propostas.</p>",
+  "tags": []
+ },
+ {
+  "id": "leads-e-empresas-duplicidade-por-responsavel",
+  "titulo": "Leads e empresas: duplicidade por responsável",
+  "mes": 12,
+  "ano": 2026,
+  "modulo": "Comercial",
+  "tipo": "Melhoria",
+  "caminho": "",
+  "resumo": "O mesmo nome, CNPJ, e-mail ou telefone pode existir na carteira de responsáveis diferentes, mas não duas vezes na mesma.",
+  "html": "<p>O mesmo nome, CNPJ, e-mail ou telefone pode existir na carteira de responsáveis diferentes, mas não duas vezes na mesma.</p>",
+  "tags": []
+ },
+ {
+  "id": "tabela-de-vendas-com-a-coluna-bloco",
+  "titulo": "Tabela de vendas com a coluna Bloco",
+  "mes": 12,
+  "ano": 2026,
+  "modulo": "Comercial",
+  "tipo": "Melhoria",
+  "caminho": "",
+  "resumo": "A tabela de vendas do empreendimento, em PDF e Excel, passa a mostrar o bloco de cada unidade.",
+  "html": "<p>A tabela de vendas do empreendimento, em PDF e Excel, passa a mostrar o bloco de cada unidade.</p>",
+  "tags": []
+ },
+ {
+  "id": "repasse-acordo-e-rescisao-na-locacao",
+  "titulo": "Repasse, acordo e rescisão na Locação",
+  "mes": 12,
+  "ano": 2026,
+  "modulo": "Locação",
+  "tipo": "Melhoria",
+  "caminho": "",
+  "resumo": "Extrato do proprietário mais completo, entrada do acordo com baixa e rescisões numa aba do Acompanhamento.",
+  "html": "<p>Extrato do proprietário mais completo, entrada do acordo com baixa e rescisões numa aba do Acompanhamento.</p><ul><li>Extrato do proprietário com as linhas Outros créditos, Taxa de intermediação e “Fica para o próximo mês”</li><li>No acordo, a entrada vira parcela com baixa, e a etapa da régua “com aprovação do gestor” bloqueia de fato</li><li>Rescisões viraram uma aba do Acompanhamento</li></ul>",
+  "tags": []
+ },
+ {
+  "id": "aprovacoes-so-pelo-gestor-de-cada-modulo",
+  "titulo": "Aprovações só pelo gestor de cada módulo",
+  "mes": 12,
+  "ano": 2026,
+  "modulo": "Segurança",
+  "tipo": "Melhoria",
+  "caminho": "",
+  "resumo": "Aprovar ou reprovar títulos a pagar, contratos de venda, pedidos e contratos de compras passou a ser só do gestor do módulo. O usuário só vê títulos das filiais a que tem acesso, e as telas de Pagamentos exigem permissão no módulo também quando abertas pelo endereço.",
+  "html": "<p>Aprovar ou reprovar títulos a pagar, contratos de venda, pedidos e contratos de compras passou a ser só do gestor do módulo. O usuário só vê títulos das filiais a que tem acesso, e as telas de Pagamentos exigem permissão no módulo também quando abertas pelo endereço.</p>",
+  "tags": [
+   "Pagamentos",
+   "Recebíveis",
+   "Suprimentos"
+  ]
+ },
+ {
+  "id": "indice-percentual-faltando",
+  "titulo": "Índice percentual faltando",
+  "mes": 12,
+  "ano": 2026,
+  "modulo": "Recebíveis",
+  "tipo": "Correção",
+  "caminho": "",
+  "resumo": "No reajuste por índice percentual, se faltar um mês lançado, a parcela não atualiza e o sistema avisa qual índice lançar. Antes ela saía com valor menor, sem aviso, e o boleto era gerado.",
+  "html": "<p>No reajuste por índice percentual, se faltar um mês lançado, a parcela não atualiza e o sistema avisa qual índice lançar. Antes ela saía com valor menor, sem aviso, e o boleto era gerado.</p>",
+  "tags": []
+ },
+ {
+  "id": "reajuste-anual-com-12-meses",
+  "titulo": "Reajuste anual com 12 meses",
+  "mes": 12,
+  "ano": 2026,
+  "modulo": "Recebíveis",
+  "tipo": "Correção",
+  "caminho": "",
+  "resumo": "No índice percentual, o reajuste anual de venda e de locação saía com 13 meses. Agora são 12.",
+  "html": "<p>No índice percentual, o reajuste anual de venda e de locação saía com 13 meses. Agora são 12.</p>",
+  "tags": [
+   "Locação"
+  ]
+ },
+ {
+  "id": "juros-no-boleto-por-banco",
+  "titulo": "Juros no boleto por banco",
+  "mes": 12,
+  "ano": 2026,
+  "modulo": "Recebíveis",
+  "tipo": "Correção",
+  "caminho": "",
+  "resumo": "Itaú, Bradesco e Sicredi cobravam juros em contrato sem juros. O Santander falhava com juros e multa zerados e agora gera o boleto sem essa cobrança.",
+  "html": "<p>Itaú, Bradesco e Sicredi cobravam juros em contrato sem juros. O Santander falhava com juros e multa zerados e agora gera o boleto sem essa cobrança.</p>",
+  "tags": []
+ },
+ {
+  "id": "pagamento-menor-que-o-boleto-e-nosso-numero",
+  "titulo": "Pagamento menor que o boleto e Nosso Número",
+  "mes": 12,
+  "ano": 2026,
+  "modulo": "Recebíveis",
+  "tipo": "Correção",
+  "caminho": "",
+  "resumo": "No retorno, pagamento menor que o boleto vira baixa parcial (antes quitava a parcela). O Nosso Número não se repete mais quando a geração falha no meio.",
+  "html": "<p>No retorno, pagamento menor que o boleto vira baixa parcial (antes quitava a parcela). O Nosso Número não se repete mais quando a geração falha no meio.</p>",
   "tags": []
  },
  {
@@ -189,8 +666,8 @@ window.NOVIDADES = [
   "modulo": "Recebíveis",
   "tipo": "Correção",
   "caminho": "",
-  "resumo": "Quando uma parcela recebia baixas parciais em meses diferentes, o valor recebido aparecia só em parte. Agora todas as baixas são somadas, e a correção do saldo restante parte da data da primeira baixa.",
-  "html": "<p>Quando uma parcela recebia baixas parciais em meses diferentes, o valor recebido aparecia só em parte. Agora todas as baixas são somadas, e a correção do saldo restante parte da data da primeira baixa.</p>",
+  "resumo": "Quando uma parcela recebia baixas parciais em meses diferentes, o valor recebido aparecia só em parte. Agora todas as baixas são somadas, a correção do saldo restante parte da data da primeira baixa e a multa é cobrada uma vez só.",
+  "html": "<p>Quando uma parcela recebia baixas parciais em meses diferentes, o valor recebido aparecia só em parte. Agora todas as baixas são somadas, a correção do saldo restante parte da data da primeira baixa e a multa é cobrada uma vez só.</p>",
   "tags": []
  },
  {
@@ -215,6 +692,92 @@ window.NOVIDADES = [
   "caminho": "",
   "resumo": "Na importação de lançamentos do contas a pagar, o rateio das apropriações às vezes somava 99,9999% e a aprovação recusava o título. Agora o rateio fecha exatamente 100%.",
   "html": "<p>Na importação de lançamentos do contas a pagar, o rateio das apropriações às vezes somava 99,9999% e a aprovação recusava o título. Agora o rateio fecha exatamente 100%.</p>",
+  "tags": []
+ },
+ {
+  "id": "conciliacao-de-parcela-parcial",
+  "titulo": "Conciliação de parcela parcial",
+  "mes": 12,
+  "ano": 2026,
+  "modulo": "Pagamentos",
+  "tipo": "Correção",
+  "caminho": "",
+  "resumo": "A conciliação não aceita mais parcela que já não está em aberto (antes uma parcela parcial virava quitada sem baixa). O saldo inicial do dia passou a considerar só os lançamentos conciliados.",
+  "html": "<p>A conciliação não aceita mais parcela que já não está em aberto (antes uma parcela parcial virava quitada sem baixa). O saldo inicial do dia passou a considerar só os lançamentos conciliados.</p>",
+  "tags": []
+ },
+ {
+  "id": "nf-e-capturadas-com-selo-vermelho",
+  "titulo": "NF-e capturadas com selo vermelho",
+  "mes": 12,
+  "ano": 2026,
+  "modulo": "Fiscal",
+  "tipo": "Correção",
+  "caminho": "",
+  "resumo": "NF-e autorizadas apareciam como não autorizadas e não podiam ser lançadas. Corrigido, inclusive nas notas já capturadas. As letras do CNPJ alfanumérico também não são mais removidas na importação de XML.",
+  "html": "<p>NF-e autorizadas apareciam como não autorizadas e não podiam ser lançadas. Corrigido, inclusive nas notas já capturadas. As letras do CNPJ alfanumérico também não são mais removidas na importação de XML.</p>",
+  "tags": []
+ },
+ {
+  "id": "datas-e-situacao-no-portal-do-cliente",
+  "titulo": "Datas e situação no Portal do Cliente",
+  "mes": 12,
+  "ano": 2026,
+  "modulo": "Recebíveis",
+  "tipo": "Correção",
+  "caminho": "",
+  "resumo": "As datas apareciam um dia antes e a parcela ficava “Atrasado” no próprio dia do vencimento. O status do contrato agora mostra a situação real, parcela paga em parte mostra o recebido e o saldo, e contrato ainda em aprovação não aparece no portal.",
+  "html": "<p>As datas apareciam um dia antes e a parcela ficava “Atrasado” no próprio dia do vencimento. O status do contrato agora mostra a situação real, parcela paga em parte mostra o recebido e o saldo, e contrato ainda em aprovação não aparece no portal.</p>",
+  "tags": [
+   "Portal do Cliente"
+  ]
+ },
+ {
+  "id": "contrato-reprovado-aparecendo-como-ativo",
+  "titulo": "Contrato reprovado aparecendo como ativo",
+  "mes": 12,
+  "ano": 2026,
+  "modulo": "Recebíveis",
+  "tipo": "Correção",
+  "caminho": "",
+  "resumo": "Contrato reprovado não aparece mais como “Ativo” na carteira, no Excel e no PDF, e parcelas canceladas não entram mais no “R$ Aberto”.",
+  "html": "<p>Contrato reprovado não aparece mais como “Ativo” na carteira, no Excel e no PDF, e parcelas canceladas não entram mais no “R$ Aberto”.</p>",
+  "tags": []
+ },
+ {
+  "id": "calculos-da-locacao",
+  "titulo": "Cálculos da Locação",
+  "mes": 12,
+  "ano": 2026,
+  "modulo": "Locação",
+  "tipo": "Correção",
+  "caminho": "",
+  "resumo": "Correções em rescisão, reajuste, repasse e vencimentos no fim do mês.",
+  "html": "<p>Correções em rescisão, reajuste, repasse e vencimentos no fim do mês.</p><ul><li>Efetivar a rescisão devolve o imóvel para “Disponível”, e a multa rescisória após renovação sai certa</li><li>Reajuste e carta de reajuste usam a data-base e o aluguel da renovação</li><li>Aluguel pago em dois meses é creditado certo ao proprietário, e o repasse é reapurado após baixa ou estorno</li><li>Vencimento nos dias 29 a 31 não gera data inválida; a vacância do painel conta só contratos ativos</li></ul>",
+  "tags": []
+ },
+ {
+  "id": "cotacoes-orcamentos-e-insumos",
+  "titulo": "Cotações, orçamentos e insumos",
+  "mes": 12,
+  "ano": 2026,
+  "modulo": "Suprimentos",
+  "tipo": "Correção",
+  "caminho": "",
+  "resumo": "Contrato gerado pela cotação saía com apropriações zeradas, e etapas novas do orçamento eram todas numeradas como 001. Corrigido. Insumo em uso não pode ser excluído, e a janela mostra onde ele está sendo usado.",
+  "html": "<p>Contrato gerado pela cotação saía com apropriações zeradas, e etapas novas do orçamento eram todas numeradas como 001. Corrigido. Insumo em uso não pode ser excluído, e a janela mostra onde ele está sendo usado.</p>",
+  "tags": []
+ },
+ {
+  "id": "dashboard-do-crm",
+  "titulo": "Dashboard do CRM",
+  "mes": 12,
+  "ano": 2026,
+  "modulo": "Comercial",
+  "tipo": "Correção",
+  "caminho": "",
+  "resumo": "O filtro de funil vale para o painel inteiro, a meta soma todos os meses do período e o usuário comum compara a meta só com as vendas dele.",
+  "html": "<p>O filtro de funil vale para o painel inteiro, a meta soma todos os meses do período e o usuário comum compara a meta só com as vendas dele.</p>",
   "tags": []
  },
  {
@@ -278,6 +841,18 @@ window.NOVIDADES = [
   "tags": []
  },
  {
+  "id": "motivo-do-erro-do-boleto-asaas",
+  "titulo": "Motivo do erro do boleto Asaas",
+  "mes": 11,
+  "ano": 2026,
+  "modulo": "Recebíveis",
+  "tipo": "Melhoria",
+  "caminho": "",
+  "resumo": "Quando o boleto não é gerado, o motivo real aparece (na tela de parcelas, passando o mouse no ícone de alerta). Cliente sem CPF/CNPJ também recebe um aviso claro.",
+  "html": "<p>Quando o boleto não é gerado, o motivo real aparece (na tela de parcelas, passando o mouse no ícone de alerta). Cliente sem CPF/CNPJ também recebe um aviso claro.</p>",
+  "tags": []
+ },
+ {
   "id": "e-mail-validado-no-cadastro-de-clientes-e-fornecedores",
   "titulo": "E-mail validado no cadastro de clientes e fornecedores",
   "mes": 11,
@@ -285,9 +860,37 @@ window.NOVIDADES = [
   "modulo": "Cadastros e integrações",
   "tipo": "Melhoria",
   "caminho": "",
-  "resumo": "O sistema confere o e-mail no cadastro, na importação e no cadastro rápido. Antes de gerar boleto no Asaas, avisa qual e-mail está errado em vez de a cobrança falhar sem explicação.",
-  "html": "<p>O sistema confere o e-mail no cadastro, na importação e no cadastro rápido. Antes de gerar boleto no Asaas, avisa qual e-mail está errado em vez de a cobrança falhar sem explicação.</p>",
+  "resumo": "O sistema confere o e-mail no cadastro, na importação e no cadastro rápido. O campo aceita vários e-mails separados por “;”. Antes de gerar boleto no Asaas, avisa qual e-mail está errado em vez de a cobrança falhar sem explicação.",
+  "html": "<p>O sistema confere o e-mail no cadastro, na importação e no cadastro rápido. O campo aceita vários e-mails separados por “;”. Antes de gerar boleto no Asaas, avisa qual e-mail está errado em vez de a cobrança falhar sem explicação.</p>",
   "tags": []
+ },
+ {
+  "id": "subsolo-no-espelho-de-vendas",
+  "titulo": "Subsolo no espelho de vendas",
+  "mes": 11,
+  "ano": 2026,
+  "modulo": "Cadastros e integrações",
+  "tipo": "Melhoria",
+  "caminho": "",
+  "resumo": "O andar da unidade pode ser negativo: o espelho mostra “Subsolo -1”, e zero é térreo. A importação de unidades por planilha também aceita.",
+  "html": "<p>O andar da unidade pode ser negativo: o espelho mostra “Subsolo -1”, e zero é térreo. A importação de unidades por planilha também aceita.</p>",
+  "tags": [
+   "Comercial"
+  ]
+ },
+ {
+  "id": "ajuda-nos-campos-fiscais",
+  "titulo": "Ajuda nos campos fiscais",
+  "mes": 11,
+  "ano": 2026,
+  "modulo": "Fiscal",
+  "tipo": "Melhoria",
+  "caminho": "",
+  "resumo": "Ícones de ajuda na aba Fiscal do empreendimento e da empresa: tipo de empreendimento, código IBGE, CNO, matrícula-mãe, cartório, registro da incorporação e patrimônio de afetação.",
+  "html": "<p>Ícones de ajuda na aba Fiscal do empreendimento e da empresa: tipo de empreendimento, código IBGE, CNO, matrícula-mãe, cartório, registro da incorporação e patrimônio de afetação.</p>",
+  "tags": [
+   "Cadastros e integrações"
+  ]
  },
  {
   "id": "protecao-contra-cadastros-automaticos",
@@ -309,7 +912,7 @@ window.NOVIDADES = [
   "modulo": "Segurança",
   "tipo": "Melhoria",
   "caminho": "",
-  "resumo": "",
+  "resumo": "Dados da empresa, assinatura e perfis de usuário só mudam pelas mãos de administradores.",
   "html": "<ul><li>Dados da empresa, assinatura e perfil dos usuários só podem ser alterados por administradores</li><li>O usuário master da empresa não pode ser rebaixado</li><li>Limites no reenvio de e-mail e de SMS de validação</li><li>Os dados do cartão da assinatura ficam só com o Asaas; o sistema guarda apenas os 4 últimos dígitos</li></ul>",
   "tags": []
  },
@@ -335,9 +938,11 @@ window.NOVIDADES = [
   "modulo": "Fiscal",
   "tipo": "Melhoria",
   "caminho": "Contas a pagar › botão “Captura de Notas Fiscais”",
-  "resumo": "Botão Captura de Notas Fiscais direto na tela de contas a pagar, e ajuda no campo _Próximo RPS_ da configuração fiscal.",
-  "html": "<p>Botão <strong>Captura de Notas Fiscais</strong> direto na tela de contas a pagar, e ajuda no campo _Próximo RPS_ da configuração fiscal.</p>",
-  "tags": []
+  "resumo": "Botão Captura de Notas Fiscais direto na tela de contas a pagar, e ajuda no campo Próximo RPS da configuração fiscal.",
+  "html": "<p>Botão <strong>Captura de Notas Fiscais</strong> direto na tela de contas a pagar, e ajuda no campo <strong>Próximo RPS</strong> da configuração fiscal.</p>",
+  "tags": [
+   "Pagamentos"
+  ]
  },
  {
   "id": "nfs-e-no-layout-da-reforma-tributaria",
@@ -349,6 +954,18 @@ window.NOVIDADES = [
   "caminho": "",
   "resumo": "Ajustes no envio da NFS-e no novo layout (NT 007/2026): o campo de contribuições retidas passa a levar o total de PIS, COFINS e CSLL, e notas sem retenção deixam de ser rejeitadas.",
   "html": "<p>Ajustes no envio da NFS-e no novo layout (NT 007/2026): o campo de contribuições retidas passa a levar o total de PIS, COFINS e CSLL, e notas sem retenção deixam de ser rejeitadas.</p>",
+  "tags": []
+ },
+ {
+  "id": "juros-na-remessa-de-bradesco-itau-sicredi-e-caixa",
+  "titulo": "Juros na remessa de Bradesco, Itaú, Sicredi e Caixa",
+  "mes": 11,
+  "ano": 2026,
+  "modulo": "Recebíveis",
+  "tipo": "Correção",
+  "caminho": "",
+  "resumo": "Corrigido o valor de juros diário enviado no boleto para Bradesco, Itaú e Sicredi, e a mensagem de juros e multa no boleto da Caixa.",
+  "html": "<p>Corrigido o valor de juros diário enviado no boleto para Bradesco, Itaú e Sicredi, e a mensagem de juros e multa no boleto da Caixa.</p>",
   "tags": []
  },
  {
@@ -373,6 +990,18 @@ window.NOVIDADES = [
   "caminho": "",
   "resumo": "Números vindos do Excel em formatos como “-4.0” agora são lidos corretamente.",
   "html": "<p>Números vindos do Excel em formatos como “-4.0” agora são lidos corretamente.</p>",
+  "tags": []
+ },
+ {
+  "id": "portal-do-fornecedor-abrindo-a-cotacao-errada",
+  "titulo": "Portal do Fornecedor abrindo a cotação errada",
+  "mes": 11,
+  "ano": 2026,
+  "modulo": "Suprimentos",
+  "tipo": "Correção",
+  "caminho": "",
+  "resumo": "Às vezes o portal abria a primeira cotação do fornecedor em vez da que estava aberta. Corrigido.",
+  "html": "<p>Às vezes o portal abria a primeira cotação do fornecedor em vez da que estava aberta. Corrigido.</p>",
   "tags": []
  },
  {
@@ -565,8 +1194,44 @@ window.NOVIDADES = [
   "modulo": "Cadastros e integrações",
   "tipo": "Novo",
   "caminho": "",
-  "resumo": "Cadastro de pessoa física estrangeira com o documento do país dela (passaporte e outros) e a nacionalidade. O CPF pode ser informado depois, quando for exigido (por exemplo, para a escritura).",
-  "html": "<p>Cadastro de pessoa física estrangeira com o documento do país dela (passaporte e outros) e a nacionalidade. O CPF pode ser informado depois, quando for exigido (por exemplo, para a escritura).</p>",
+  "resumo": "Cadastro de pessoa física estrangeira com o documento do país dela (passaporte e outros) e a nacionalidade. O CPF pode ser informado depois, quando for exigido (por exemplo, para a escritura). Contratos e minutas saem com “de nacionalidade…” e “portador(a) do passaporte nº…”.",
+  "html": "<p>Cadastro de pessoa física estrangeira com o documento do país dela (passaporte e outros) e a nacionalidade. O CPF pode ser informado depois, quando for exigido (por exemplo, para a escritura). Contratos e minutas saem com “de nacionalidade…” e “portador(a) do passaporte nº…”.</p>",
+  "tags": []
+ },
+ {
+  "id": "cnpj-alfanumerico",
+  "titulo": "CNPJ alfanumérico",
+  "mes": 10,
+  "ano": 2026,
+  "modulo": "Cadastros e integrações",
+  "tipo": "Novo",
+  "caminho": "",
+  "resumo": "O sistema já aceita e valida o novo CNPJ com letras e números da Receita Federal, em todos os campos de CPF/CNPJ, nos portais e na API.",
+  "html": "<p>O sistema já aceita e valida o novo CNPJ com letras e números da Receita Federal, em todos os campos de CPF/CNPJ, nos portais e na API.</p>",
+  "tags": []
+ },
+ {
+  "id": "renegociacao-mais-segura",
+  "titulo": "Renegociação mais segura",
+  "mes": 10,
+  "ano": 2026,
+  "modulo": "Recebíveis",
+  "tipo": "Melhoria",
+  "caminho": "",
+  "resumo": "O valor renegociado vem sempre do valor atualizado das parcelas. Mensagens claras dizem qual parcela impede a renegociação (baixada, com boleto no banco, em remessa), e o boleto do Asaas é cancelado antes. O quadro do contrato virou “Renegociações e Antecipações”.",
+  "html": "<p>O valor renegociado vem sempre do valor atualizado das parcelas. Mensagens claras dizem qual parcela impede a renegociação (baixada, com boleto no banco, em remessa), e o boleto do Asaas é cancelado antes. O quadro do contrato virou “Renegociações e Antecipações”.</p>",
+  "tags": []
+ },
+ {
+  "id": "editor-de-minutas-mais-enxuto",
+  "titulo": "Editor de minutas mais enxuto",
+  "mes": 10,
+  "ano": 2026,
+  "modulo": "Recebíveis",
+  "tipo": "Melhoria",
+  "caminho": "",
+  "resumo": "O editor esconde os botões que não servem para contrato (código-fonte, campos de formulário, imagem). A quebra de página continua, para anexos e assinaturas.",
+  "html": "<p>O editor esconde os botões que não servem para contrato (código-fonte, campos de formulário, imagem). A quebra de página continua, para anexos e assinaturas.</p>",
   "tags": []
  },
  {
